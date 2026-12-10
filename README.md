@@ -1,51 +1,50 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0ea5e9,50:6366f1,100:a855f7&height=240&section=header&text=Vikash%20Maheshwari&fontSize=62&fontColor=ffffff&fontAlignY=42&desc=Full%20Stack%20Developer%20%C2%B7%20Web%20%C2%B7%20Mobile%20%C2%B7%20Healthcare%20Tech&descSize=18&descAlignY=64&animation=fadeIn" width="100%" alt="Vikash Maheshwari" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0f172a,75:0e7490,100:7c3aed&height=250&section=header&text=Vikash%20Maheshwari&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=AI-Augmented%20Full%20Stack%20Developer&descSize=22&descAlignY=60&animation=fadeIn" width="100%" alt="Vikash Maheshwari" />
 
 <a href="https://portfolio-vikash-gilt.vercel.app/#/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=760&height=50&lines=I+build+products+people+actually+use;React+%C2%B7+Next.js+%C2%B7+React+Native+%C2%B7+Node.js;From+pixel-perfect+UI+to+production+servers;Currently+levelling+up+with+TypeScript+%26+Angular" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=780&height=50&lines=Shipping+full+stack+products+faster+with+AI;React+%C2%B7+Next.js+%C2%B7+React+Native+%C2%B7+Node.js;Clean+architecture.+Production-ready+code.;Healthcare+%C2%B7+Commerce+%C2%B7+Marketplaces" alt="Typing animation" />
 </a>
 
 <br/><br/>
 
-<a href="https://portfolio-vikash-gilt.vercel.app/#/"><img src="https://img.shields.io/badge/PORTFOLIO-6366f1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://portfolio-vikash-gilt.vercel.app/#/"><img src="https://img.shields.io/badge/PORTFOLIO-0e7490?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://linkedin.com/in/vikash-maheshwari"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:vikasmaheshwari6267@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="mailto:vikasmaheshwari6267@gmail.com"><img src="https://img.shields.io/badge/EMAIL-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://instagram.com/vikash_maheshwarii"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 <a href="https://auth.geeksforgeeks.org/user/vikash_maheshwarii"><img src="https://img.shields.io/badge/GEEKSFORGEEKS-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=vikash6267&label=PROFILE%20VIEWS&color=6366f1&style=flat-square" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/vikash6267?style=flat-square&label=FOLLOWERS&color=0ea5e9" alt="Followers"/>
-<img src="https://img.shields.io/github/stars/vikash6267?style=flat-square&label=STARS&color=a855f7" alt="Stars"/>
+<img src="https://komarev.com/ghpvc/?username=vikash6267&label=PROFILE%20VIEWS&color=0e7490&style=flat-square" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/vikash6267?style=flat-square&label=FOLLOWERS&color=7c3aed" alt="Followers"/>
 
 </div>
 
 <br/>
 
-## ⚡ Who I Am
+## ◆ Overview
 
-> I'm a **Full Stack Developer from India** who owns a product end to end: UI/UX, component architecture, backend APIs, databases and deployment. I like shipping things that feel fast, look clean and hold up in production.
+I'm a **Full Stack Developer from India** who takes products from idea to production: UI/UX, component architecture, backend APIs, databases and deployment. I pair solid engineering fundamentals with **AI-assisted development workflows**, which lets me prototype quickly, iterate faster and still keep the code clean, tested and maintainable.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**🔭 Working on**<br/>
+**Focus**<br/>
 MERN stack products across web and mobile
 
-**🌱 Learning**<br/>
-TypeScript · Angular
+**Domains**<br/>
+Healthcare tech · Quick commerce · Marketplaces
 
 </td>
 <td width="50%" valign="top">
 
-**💬 Ask me about**<br/>
-React · Next.js · Node.js · Core Java
+**Currently learning**<br/>
+TypeScript · Angular
 
-**⚡ Fun fact**<br/>
-I collect vintage tech gadgets
+**Ask me about**<br/>
+React · Next.js · Node.js · Core Java
 
 </td>
 </tr>
@@ -53,28 +52,51 @@ I collect vintage tech gadgets
 
 <br/>
 
-## 🧩 What I Build
+## ◆ How I Work With AI
+
+AI is part of my engineering toolkit, not a replacement for engineering judgement. I use it to move faster on the right things and I review everything that ships.
+
+| Stage | How AI helps |
+|:--|:--|
+| **Planning** | Exploring architecture options, trade-offs and edge cases before writing code |
+| **Building** | Scaffolding components, APIs and boilerplate so I can focus on core logic and UX |
+| **Debugging** | Narrowing down root causes quickly and testing hypotheses against real code |
+| **Quality** | Code review, refactoring, readability and production-readiness checks |
+| **Documentation** | Clear READMEs, API docs and handover notes |
+
+<div align="center">
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-7c3aed?style=flat-square)
+![AI Assisted Development](https://img.shields.io/badge/AI_Assisted_Development-0e7490?style=flat-square)
+![LLM APIs](https://img.shields.io/badge/LLM_API_Integration-0f172a?style=flat-square)
+
+</div>
+
+<br/>
+
+## ◆ What I Build
 
 <table>
 <tr>
 <td align="center" width="33%">
-<h3>🌐 Web Apps</h3>
-Fast, responsive products in React and Next.js with clean component architecture and Tailwind-driven UI.
+<h3>🌐 Web Platforms</h3>
+Responsive products in React and Next.js with clean component architecture and polished, Tailwind-driven UI.
 </td>
 <td align="center" width="33%">
 <h3>📱 Mobile Apps</h3>
-Cross-platform apps in React Native with smooth UX, built for real-world, high-frequency use.
+Cross-platform React Native apps designed for smooth, high-frequency, real-world usage.
 </td>
 <td align="center" width="33%">
-<h3>⚙️ Backends & APIs</h3>
-Node.js and Express services on MongoDB, secure, structured and ready to scale.
+<h3>⚙️ Scalable Backends</h3>
+Secure Node.js and Express services on MongoDB, structured for growth and easy maintenance.
 </td>
 </tr>
 </table>
 
 <br/>
 
-## 🛠️ Tech Stack
+## ◆ Tech Stack
 
 <div align="center">
 
@@ -90,25 +112,34 @@ Node.js and Express services on MongoDB, secure, structured and ready to scale.
 
 <br/>
 
-## 🚀 Featured Work
+## ◆ Featured Work
 
-| Project | What it does | Built with |
+| Project | Overview | Stack |
 |:--|:--|:--|
-| 🛒 **KiraneWala** | Grocery and quick-commerce delivery app focused on a fast, smooth shopping flow | React Native · Node.js |
+| 🛒 **KiraneWala** | Grocery and quick-commerce delivery app focused on a fast, frictionless shopping flow | React Native · Node.js |
 | 🏟️ **RentalMeet** | Venue-booking marketplace with rich listing cards and detailed venue pages | Next.js · Tailwind CSS |
-| 🩻 **ScanflowAI PACS** | Medical imaging system for MRI, CT, PET and more, performance-tuned behind Nginx | Nginx · Linux |
+| 🩻 **ScanflowAI PACS** | Medical imaging platform for MRI, CT, PET and more, performance-tuned behind Nginx | Nginx · Linux |
 | 🏥 **Varn Digihealth EHR** | Electronic health records platform with an intake forms module | MERN |
 | 🎓 **Smart Kids Pre School** | Animated school website with admin panel and lead management | React |
 
 <div align="center">
 
-[**→ See everything on my portfolio**](https://portfolio-vikash-gilt.vercel.app/#/)
+[**View the full portfolio →**](https://portfolio-vikash-gilt.vercel.app/#/)
 
 </div>
 
 <br/>
 
-## 📊 GitHub Analytics
+## ◆ Engineering Principles
+
+- **Ship value, not just code.** Every feature should solve a real user problem.
+- **Readable beats clever.** Clean structure and naming make teams faster.
+- **Production first.** Performance, security and error handling are part of the definition of done.
+- **Use AI, own the result.** AI accelerates the work; I review, test and take responsibility for what goes live.
+
+<br/>
+
+## ◆ GitHub Analytics
 
 <div align="center">
 
@@ -136,17 +167,17 @@ Node.js and Express services on MongoDB, secure, structured and ready to scale.
 
 <br/>
 
-## 🤝 Let's Build Something
+## ◆ Let's Work Together
 
-Have a product idea, an app to ship, or a team that needs a dependable full stack developer? Let's talk.
+Have a product to build or a team that needs a dependable full stack developer who ships fast without cutting corners? Let's talk.
 
 <div align="center">
 
-<a href="mailto:vikasmaheshwari6267@gmail.com"><img src="https://img.shields.io/badge/Email_Me-vikasmaheshwari6267@gmail.com-6366f1?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"/></a>
+<a href="mailto:vikasmaheshwari6267@gmail.com"><img src="https://img.shields.io/badge/Email_Me-vikasmaheshwari6267%40gmail.com-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"/></a>
 <a href="https://linkedin.com/in/vikash-maheshwari"><img src="https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:6366f1,100:a855f7&height=110&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0f172a,75:0e7490,100:7c3aed&height=110&section=footer" width="100%" alt="footer" />
 
 </div>
